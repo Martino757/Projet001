@@ -1,0 +1,10 @@
+[
+  {"titre": "The Wall", "auteur": "Pink Floyd", "statut": "Disponible"},
+  {"titre": "Hotel California", "auteur": "Eagles", "statut": "Disponible"},
+  {"titre": "Sgt. Pepper's Lonely Hearts Club Band", "auteur": "The Beatles", "statut": "Disponible"},
+  {"titre": "Born to Run", "auteur": "Bruce Springsteen", "statut": "Disponible"},
+  {"titre": "Purple Rain", "auteur": "Prince", "statut": "Disponible"},
+  {"titre": "Wish You Were Here", "auteur": "Pink Floyd", "statut": "Disponible"},
+  {"titre": "A Night at the Opera", "auteur": "Queen", "statut": "Disponible"},
+  {"titre": "Blue", "auteur": "Joni Mitchell", "statut": "Disponible"}
+]

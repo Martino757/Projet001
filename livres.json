@@ -1,0 +1,12 @@
+[
+  {"titre": "Les Misérables", "auteur": "Victor Hugo", "statut": "Disponible"},
+  {"titre": "1984", "auteur": "George Orwell", "statut": "Disponible"},
+  {"titre": "Le Petit Prince", "auteur": "Antoine de Saint-Exupéry", "statut": "Disponible"},
+  {"titre": "L'Étranger", "auteur": "Albert Camus", "statut": "Disponible"},
+  {"titre": "Germinal", "auteur": "Émile Zola", "statut": "Disponible"},
+  {"titre": "Madame Bovary", "auteur": "Gustave Flaubert", "statut": "Disponible"},
+  {"titre": "Le Comte de Monte-Cristo", "auteur": "Alexandre Dumas", "statut": "Disponible"},
+  {"titre": "Les Fleurs du Mal", "auteur": "Charles Baudelaire", "statut": "Disponible"},
+  {"titre": "Notre-Dame de Paris", "auteur": "Victor Hugo", "statut": "Disponible"},
+  {"titre": "Voyage au centre de la Terre", "auteur": "Jules Verne", "statut": "Disponible"}
+]

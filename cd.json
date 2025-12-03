@@ -1,0 +1,12 @@
+[
+  {"titre": "Thriller", "auteur": "Michael Jackson", "statut": "Disponible"},
+  {"titre": "Back in Black", "auteur": "AC/DC", "statut": "Disponible"},
+  {"titre": "The Dark Side of the Moon", "auteur": "Pink Floyd", "statut": "Disponible"},
+  {"titre": "Rumours", "auteur": "Fleetwood Mac", "statut": "Disponible"},
+  {"titre": "Led Zeppelin IV", "auteur": "Led Zeppelin", "statut": "Disponible"},
+  {"titre": "Random Access Memories", "auteur": "Daft Punk", "statut": "Disponible"},
+  {"titre": "21", "auteur": "Adele", "statut": "Disponible"},
+  {"titre": "Kind of Blue", "auteur": "Miles Davis", "statut": "Disponible"},
+  {"titre": "Nevermind", "auteur": "Nirvana", "statut": "Disponible"},
+  {"titre": "Abbey Road", "auteur": "The Beatles", "statut": "Disponible"}
+]
