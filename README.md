@@ -43,8 +43,8 @@ python app.py
 ### Connexion
 
 **Administrateur par défaut :**
-- Login : `admin`
-- Mot de passe : `admin`
+- Login : `adm`
+- Mot de passe : `p@ssw0rd`
 
 ## Fonctionnalités
 
