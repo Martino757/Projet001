@@ -35,6 +35,28 @@ db.create_tables()
 db.init_admin()
 
 
+# ==================== PAGE D'ACCUEIL ====================
+
+@app.get("/", tags=["Accueil"])
+def accueil():
+    """Page d'accueil de l'API Médiathèque"""
+    return {
+        "message": "Bienvenue sur l'API Médiathèque",
+        "version": "1.0.0",
+        "documentation": "/docs",
+        "endpoints": {
+            "utilisateurs": "/utilisateurs",
+            "medias": "/medias",
+            "emprunts": "/emprunts",
+            "authentification": "/auth/login"
+        },
+        "admin": {
+            "login": "adm",
+            "password": "p@ssw0rd"
+        }
+    }
+
+
 # ==================== MODÈLES PYDANTIC ====================
 
 class UtilisateurCreate(BaseModel):
